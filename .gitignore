@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+ai-engine/.venv/
+ai-engine/__pycache__/
+ai-engine/tests/__pycache__/
+*.pyc
+__pycache__/
+backend/target/
+frontend/dist/
+
+# Environment & Secrets
+.env
+*.env.local
+backend/src/main/resources/application-local.yml
+backend/uploads/
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+*.log
